@@ -1,0 +1,28 @@
+{
+  "hosts": {
+    "my-server": {
+      "host": "192.168.1.100",
+      "port": 22,
+      "username": "admin",
+      "password": "your-password-here"
+    },
+    "dev-server": {
+      "host": "dev.example.com",
+      "port": 22,
+      "username": "developer",
+      "privateKeyPath": "~/.ssh/id_rsa"
+    },
+    "prod-server": {
+      "host": "prod.example.com",
+      "port": 2222,
+      "username": "deploy",
+      "privateKeyPath": "~/.ssh/deploy_key",
+      "passphrase": "optional-key-passphrase"
+    }
+  },
+  "settings": {
+    "sessionTimeoutMinutes": 10,
+    "commandTimeoutSeconds": 30,
+    "defaultPort": 22
+  }
+}
